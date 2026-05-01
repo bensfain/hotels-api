@@ -1,0 +1,37 @@
+[
+    {
+      "hotel_name": "Grand Sahid Jaya",
+      "harga": 1250000,
+      "rating": 4.5,
+      "lokasi": "Jakarta Pusat",
+      "review": "1.2k reviews"
+    },
+    {
+      "hotel_name": "The Kayon Jungle Resort",
+      "harga": 4500000,
+      "rating": 4.9,
+      "lokasi": "Ubud, Bali",
+      "review": "850 reviews"
+    },
+    {
+      "hotel_name": "Kuta Beach Heritage",
+      "harga": 850000,
+      "rating": 4.2,
+      "lokasi": "Badung, Bali",
+      "review": "3.2k reviews"
+    },
+    {
+      "hotel_name": "The Trans Luxury Hotel",
+      "harga": 2100000,
+      "rating": 4.8,
+      "lokasi": "Bandung",
+      "review": "5.7k reviews"
+    },
+    {
+      "hotel_name": "Amanjiwo",
+      "harga": 15000000,
+      "rating": 5.0,
+      "lokasi": "Magelang, Jawa Tengah",
+      "review": "420 reviews"
+    }
+  ]
